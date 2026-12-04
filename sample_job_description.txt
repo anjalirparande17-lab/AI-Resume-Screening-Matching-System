@@ -1,0 +1,3 @@
+AI Engineer / NLP Developer
+
+We are seeking an AI Engineer with strong Python programming and machine learning knowledge. The candidate should have hands-on experience in Natural Language Processing (NLP), text preprocessing, TF-IDF, embeddings, Sentence Transformers, and transformer models such as BERT. Experience with scikit-learn, pandas, NumPy, Streamlit, Flask or FastAPI, Git, and deploying ML applications is preferred. Candidates should understand model evaluation, cosine similarity, data cleaning, and building interactive AI applications.
